@@ -1,16 +1,22 @@
 # MiChat VIP Bypass - Langkah Selanjutnya
 
-## Status Saat Ini
+## Status Saat Ini (UPDATED)
 
 ### ✅ File yang SUDAH Dipatch:
-1. **PaymentRightStatus.smali** - `inValidityPeriod()`, `expired()`, `getStatus()`, `getVipLevel()` ✅
+1. **PaymentRightStatus.smali** - `inValidityPeriod()`, `expired()`, `getStatus()` ✅
 2. **GoldenBoothStatus.smali** - `inValidityPeriod()`, `expired()`, `getStatus()` ✅
 3. **PeopleMatchUserMemberInfo.smali** - `isMember()` ✅
 4. **ListConfig.smali** - `getShowMembershipIcon()` ✅
-5. **i.smali** - `E()` ✅ (partial, perlu lanjut)
+5. **i.smali** - `E()`, `h()`, `q()` ✅ (Block Ads)
+6. **MainTabsActivity.smali** - Skip BindAccountActivity launch ✅
+7. **is5.smali** - Skip Google bind navigation ✅
+8. **lc0.smali** - Method `U()` silenced (hide "Sesi koneksi habis") ✅
+9. **IdolChatterActivity.smali** - Method `T2()` silenced ✅
 
-### ❌ File yang BELUM Dipatch / Perlu Dilanjutkan:
-1. **i.smali** - method `h()` dan `q()` belum di-patch
+### ✅ REBRANDING:
+- App name → "Support Xiaomi"
+- Splash screen → Plain color (no logo)
+- Launcher icon → Plain green icon
 
 ---
 
