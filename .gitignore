@@ -1,0 +1,19 @@
+# Binaries
+*.apk
+*.jks
+*.idsig
+
+# Apktool output (too large)
+apktool_output/
+
+# Raw extracted files
+raw_extract/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
